@@ -2,7 +2,7 @@
 
 ### Industrial Systems Engineering Student | Aspiring Developer
 
-안녕하세요! 산업시스템공학을 전공하고 있는 학생입니다.
+안녕하세요! 산업경영공학을 전공하고 있는 학생입니다.
 
 프로그래밍과 게임 개발에 관심이 있으며, 다양한 프로젝트를 통해 개발 역량을 키워가고 있습니다.
 
